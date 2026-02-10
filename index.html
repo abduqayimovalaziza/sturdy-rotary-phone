@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .moshina{
+           
+           margin-bottom: 300px;
+            margin-left: 200px;
+            margin-top: 50px;
+            animation-name:circle;
+            animation-iteration-count: infinite;
+            animation-duration: 10s;
+           
+            animation-delay: 12s;
+        }
+        @keyframes circle{
+            0%{
+                transform: translateX(0);
+            }
+            25%{
+                transform: translateX(330px);
+            }
+             50%{
+                transform: translateX(660px);
+            }
+              75%{
+                transform: translateX(1000px);
+            }
+              100%{
+                transform: translateX(0);
+            }
+        }
+        .container{
+            width: 100px;
+            height: 200px;
+            background-color: black;
+            border-radius: 30px;
+          
+            margin-left: 45%;
+            display: flex;
+            justify-content: space-around;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .tayoq{
+            width: 20px;
+            height: 250px;
+            border-radius: 25px;
+            background-color: black;
+            margin-left: 47.5%;
+            position: relative;
+            bottom: 10px;
+        }
+        .red{
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgb(228, 25, 25);
+            animation-name: red;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-delay: 3s;
+            animation-timing-function:ease ;
+        }
+        @keyframes red{
+            0%{
+                background-color: rgb(107, 29, 29);
+            }
+            50%{
+                background-color: rgb(190, 39, 39);
+            }
+            100%{
+                 background-color: rgb(228, 25, 25);
+            }
+        }
+        .yellow{
+             width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color:rgb(223, 223, 11);
+             animation-name:yellow;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+           animation-delay: 7s;
+            animation-timing-function:ease;
+            
+        }
+          @keyframes yellow{
+            0%{
+                background-color: rgb(121, 121, 37)
+            }
+            50%{
+                background-color:rgb(196, 196, 14);
+            }
+            100%{
+                  background-color:rgb(223, 223, 11) ;
+            }
+        }
+        .green{
+             width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgb(153, 250, 7);
+            animation-name: green;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-delay:11s;
+            
+        }
+          @keyframes green{
+            0%{
+                background-color:rgb(17, 71, 17)
+            }
+            50%{
+                background-color:rgb(123, 182, 36);
+            }
+            100%{
+                   background-color: rgb(153, 250, 7);
+            }
+        }
+    </style>
+</head>
+<body>
+    
+
+
+        <div class="container">
+            <div class="red"></div>
+            <div class="yellow"></div>
+            <div class="green"></div>
+        </div>
+
+        <div class="tayoq"></div>
+
+        <div class="moshina">
+        <img src="/car (2).png" alt="" width="500px" height="500px">
+        </div>
+</body>
+</html>
